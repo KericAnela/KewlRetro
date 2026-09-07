@@ -1,0 +1,18 @@
+{
+  "categories": {
+    "software": [
+      {
+        "name": "Udruženje Linux Korisnika BiH - ULK",
+        "url": "https://web.archive.org/web/20060613063832/http://linux.org.ba/",
+        "description": "A website about Linux. The website still exists today!"
+      }
+    ],
+    "hardware": [
+      {
+        "name": "Telekomunikacije",
+        "url": "https://web.archive.org/web/20010520171936/http://www.telekomunikacije.co.yu/",
+        "description": "It has a whole bunch of stuff that's telecom related"
+      }
+    ]
+  }
+}

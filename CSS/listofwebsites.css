@@ -1,0 +1,59 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    color: grey;
+    margin: 20px;
+    background-color: black;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.search-box input {
+    width: 300px;
+    padding: 5px;
+    background-color: black;
+    color: grey;
+}
+
+#searchButton {
+    background: none;
+    border: none;
+    outline: none;
+    background-color: black;
+    color: grey;
+    cursor: pointer;
+}
+
+.directory {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    border-top: 2px solid;
+    padding-top: 5px;
+}
+
+.someLink {
+    border-bottom: 1px solid grey;
+    padding-bottom: 20px;
+}
+
+a { 
+    color: #0000EE; 
+}
+
+a:visited { 
+    color: #551A8B; 
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.8em;
+}
