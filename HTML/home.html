@@ -10,7 +10,7 @@
     <header>
         <h1>KewlRetro</h1>
         <div class="search-box">
-            <input type="text" placeholder="Search the directory!">
+            <input type="text" id="searchInput" placeholder="Search the directory!">
             <button id="searchButton">Search</button>
         </div>
         <p>A website directory for old ex-yu sites!</p>
@@ -54,6 +54,11 @@
         <p>This is just a simple footer, pay this no mind please!</p>
     </footer>
 
-    <script src="/JS/search_engine.js"></script>
+    <script type="module">
+        import Fuse from "https://cdn.jsdelivr.net/npm/fuse.js@7.5.0/dist/fuse.mjs";
+        window.Fuse = Fuse;
+    </script>
+    <script src="/JS/listofwebsites.js"></script>
+
 </body>
 </html>

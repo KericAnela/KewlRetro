@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KewlRetro search</title>
+    <link rel="stylesheet" href="/CSS/home.css">
+</head>
+<body>
+
+    <header>
+        <h1>KewlRetro</h1>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search the directory!">
+            <button type="button" id="searchButton">Search</button>
+        </div>
+    </header>
+
+    <main class="directory">
+        <p id="resultsStatus"></p>
+        <div id="resultsList"></div>
+    </main>
+
+    <footer>
+        <hr>
+        <p>"What the superior man seeks is in himself; what the small man seeks is in others." - Confucius</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.5.0/dist/fuse.min.js"></script>
+    <script src="/JS/listofwebsites.js"></script>
+</body>
+</html>
